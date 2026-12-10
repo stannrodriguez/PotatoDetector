@@ -21,7 +21,7 @@ defusedxml==0.6.0
 docutils==0.15.2
 entrypoints==0.3
 enum-compat==0.0.3
-future==0.18.2
+future==0.18.3
 gast==0.2.2
 google-auth==1.11.2
 google-auth-oauthlib==0.4.1
@@ -59,9 +59,9 @@ nbformat==5.0.3
 notebook==6.0.3
 numpy==1.18.1
 oauthlib==3.1.0
-opencv-python==4.2.0.32
+opencv-python==4.8.1.78
 opt-einsum==3.1.0
-pandas==0.25.3
+pandas==1.0.4
 pandas-datareader==0.8.1
 pandocfilters==1.4.2
 parso==0.5.2
@@ -84,7 +84,7 @@ pyparsing==2.4.6
 pyrsistent==0.15.7
 python-dateutil==2.8.0
 pytz==2019.3
-PyYAML==5.3
+PyYAML==5.4
 pyzmq==18.1.1
 Quandl==3.5.0
 requests==2.22.0
